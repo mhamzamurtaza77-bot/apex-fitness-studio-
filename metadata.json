@@ -1,0 +1,6 @@
+{
+  "name": "Apex Fitness Studio",
+  "description": "Precision strength, conditioning, and personal training studio in F-7 Markaz, Islamabad with an interactive 3D showcase, instant free trial pass booking, and 24/7 AI receptionist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

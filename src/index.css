@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-obsidian: #05070b;
+  --color-surface: #0b0f17;
+  --color-cyan-accent: #06b6d4;
+  --color-emerald-accent: #10b981;
+}
+
+@layer base {
+  html {
+    background-color: #05070b;
+    color: #f4f6fa;
+    font-family: var(--font-sans);
+    color-scheme: dark;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #05070b;
+    color: #f4f6fa;
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #e7e5e4;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090a0f;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(231, 229, 228, 0.45);
+}
+
+/* Print layout for Reception QR Card */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #qr-print-card,
+  #qr-print-card * {
+    visibility: visible;
+  }
+  #qr-print-card {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 420px;
+    height: fit-content;
+    background: #05070b !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    box-shadow: none !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
