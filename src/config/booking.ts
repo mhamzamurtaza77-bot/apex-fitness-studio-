@@ -6,8 +6,7 @@
  * into your Google Sheet. All bookings are also persisted locally in localStorage
  * for instant access inside the Owner Leads View.
  */
-export const GOOGLE_SHEET_URL =
-  'https://script.google.com/macros/s/YOUR_GOOGLE_APPS_SCRIPT_DEPLOYMENT_ID/exec';
+export const GOOGLE_SHEET_URL = "https://google.com";
 
 export const STUDIO_INFO = {
   name: 'Apex Fitness Studio',
